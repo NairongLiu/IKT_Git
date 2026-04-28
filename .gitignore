@@ -1,0 +1,15 @@
+[Ll]ibrary/
+
+# ===============================
+# Task:
+# Add your own ignore rules below
+# Folders/files to be ignored:
+# Temp/
+# Logs/
+# Build/
+# .vs/
+# Obj/
+# UserSettings/
+# *.csproj
+# *.sln
+# ===============================
